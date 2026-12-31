@@ -1,12 +1,12 @@
 module github.com/leodido/go-syslog/v4
 
-go 1.21
+go 1.25.0
 
 require (
 	github.com/davecgh/go-spew v1.1.1
 	github.com/leodido/ragel-machinery v0.0.0-20190525184631-5f46317e436b
 	github.com/stretchr/testify v1.9.0
-	golang.org/x/text v0.15.0
+	golang.org/x/text v0.39.0
 )
 
 require (
